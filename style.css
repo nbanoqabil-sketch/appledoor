@@ -61,6 +61,8 @@ h1, h2, h3, p { margin-top: 0; }
 .text-link { display: inline-flex; align-items: center; gap: 11px; font-size: 11px; font-weight: 600; }
 .text-link span, .project-arrow, .contact-email span { transition: transform .2s ease; }
 .text-link:hover span, .project-card:hover .project-arrow, .contact-email:hover span { transform: translate(3px, -3px); }
+.welcome-trigger { padding: 0; border: 0; color: inherit; background: transparent; font-family: inherit; cursor: pointer; }
+.welcome-message { margin: 14px 0 0; color: #d0d8d1; font-size: 12px; }
 .hero-note { margin: 43px 0 0; color: #afbeb1; font-size: 9px; }
 
 .hero-art { position: relative; width: 100%; max-width: 430px; height: 430px; justify-self: end; overflow: hidden; background: #d9cdb5; }
@@ -170,7 +172,7 @@ h1, h2, h3, p { margin-top: 0; }
 .footer-mark { color: var(--forest); font-size: 24px; }
 .footer-inner p { margin: 0; font-size: 9px; }
 
-a:focus-visible { outline: 2px solid #c5b991; outline-offset: 4px; }
+a:focus-visible, button:focus-visible { outline: 2px solid #c5b991; outline-offset: 4px; }
 
 @media (max-width: 850px) {
   .container { width: min(100% - 44px, 680px); }
